@@ -34,11 +34,13 @@ During one installation of Debian, the Wifi firmware was not installed as part o
 
 
 ## Installing PhotonVision
-TBD
 
-1. Read the PhotonVision installation docs
+1. Read the PhotonVision docs for a [Debian-base co-processor installation](https://docs.photonvision.org/en/latest/docs/getting-started/installation/sw_install/other-coprocessors.html)
 2. Run the installation
+> * Open up the console
+> * Run the commands listed in the docs to: download the install.sh file and make it executable, run it, and reboot the system.
 3. Verifying the installation
+> * After running the installation process you should see that photonvision.service is running
 
 
 ## Loading the PhotonVision Dashboard
