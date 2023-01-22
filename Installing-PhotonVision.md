@@ -7,8 +7,15 @@ TBD
 > * Size the main Windows partition to make room for the Debian install using DiskManager
 > * Don't create a partition for Debian. Let Debian's installation process do this for you.
 > * If you are re-installing Debian, use Windows DiskManager to clean away the partitions created by the previous install. Make sure you don't delete the main Windows partition, the recovery partition, or the EFI partition.
-2. Prepare the Debian image
+2. Prepare a bootable USB drive
+> * Download the .iso image file for the latest stable release of Debian (11.6 used as of this writing)
+> * Download [Rufus](https://rufus.ie/en/) to create a bootable USB with the .iso file as described [on the wiki installation page](https://wiki.debian.org/DebianInstall)
+> * Before burning the image, if necessary, reformat the USB drive to FAT32.
+> * Create the bootable drive using Rufus, making sure to select the "DD" writing mode.
 3. Prepare the non-included firmware
+> * Download the [non-free firmware](https://cdimage.debian.org/cdimage/unofficial/non-free/firmware) (using [bullseye, version 11.6](https://cdimage.debian.org/cdimage/unofficial/non-free/firmware/bullseye/11.6.0/) as of this writing)
+> * You will use a separate USB drive for the firmware. Before copying the files, if necessary, reformat the USB drive to FAT32.
+> * Move the firmware zip to the USB drive and unpack it. Make sure that the unpacked files (e.g., *.deb) are all in a directory named "firmware"
 4. Run the Debian installation process
 5. Other notes
 
