@@ -40,7 +40,7 @@ During one installation of Debian, the Wifi firmware was not installed as part o
 > * Open up the console
 > * Run the commands listed in the docs to: download the install.sh file and make it executable, run it, and reboot the system.
 3. Verifying the installation
-> * After running the installation process you should see that photonvision.service is running
+> * After running the installation process and rebooting you should see that photonvision.service is running
 
 
 ## Loading the PhotonVision Dashboard
