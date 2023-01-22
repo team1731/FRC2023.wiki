@@ -24,6 +24,7 @@ This page documents the procedures for getting PhotonVision up and running using
 > * When setting up the user accounts, create a user account named "team1731" and use the standard team password for both the root and team1731 accounts.
 
 **Note Regarding Wifi Firmware**
+
 During one installation of Debian, the Wifi firmware was not installed as part of the initial install process. If this happens, you can install the Wifi firmware after the fact by doing the following:
 > * Copy the *.deb file that begins with "firmware-iwlwifi" from the downloaded non-free firmware USB to the Downloads directory.
 > * Open up the console and move to the Downloads directory and run the command: dpkg -i *.deb
