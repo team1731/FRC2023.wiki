@@ -1,7 +1,6 @@
-TBD
+This page documents the procedures for getting PhotonVision up and running using a Debian co-processor model. This arrangement has been selected so that we can handle multiple cameras simultaneously. For the 2023 season, we are using a MiniPC with a partitioned drive and installing Debian 11.6 (bullseye).
 
 ## Installing Debian
-TBD
 
 1. Partition sizing
 > * Size the main Windows partition to make room for the Debian install using DiskManager
