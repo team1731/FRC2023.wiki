@@ -1,11 +1,12 @@
-This page documents the procedures for getting PhotonVision up and running using a Debian co-processor model. This arrangement has been selected so that we can handle multiple cameras simultaneously. For the 2023 season, we are using a MiniPC with a partitioned drive and installing Debian 11.6 (bullseye).
+This page documents the procedures for getting PhotonVision up and running using a co-processor model running Ubuntu. This arrangement has been selected so that we can handle multiple cameras simultaneously. For the 2023 season, we are using a MiniPC with a partitioned drive and installing Ubuntu 22.04 (LTS version and standard for FRC 2023).
 
-## Installing Debian
+## Installing Ubuntu
 
 1. Partition sizing
 > * Size the main Windows partition to make room for the Debian install using DiskManager
-> * Don't create a partition for Debian. Let Debian's installation process do this for you.
-> * If you are re-installing Debian, use Windows DiskManager to clean away the partitions created by the previous install. Make sure you don't delete the main Windows partition, the recovery partition, or the EFI partition.
+> * Don't create a partition for Ubuntu. Let Ubuntu's installation process do this for you.
+> * If you are re-installing Ubuntu, use Windows DiskManager to clean away the partitions created by the previous install. Make sure you don't delete the main Windows partition, the recovery partition, or the EFI System partition.
+> > * You can access Windows Disk Management by right-clicking on "This PC" to open the computer management console.
 2. Prepare a bootable USB drive
 > * Download the .iso image file for the latest stable release of Debian ([11.6 amd64 netinst image](https://www.debian.org/releases/bullseye/debian-installer/) used as of this writing)
 > * Download [Rufus](https://rufus.ie/en/) to create a bootable USB with the .iso file as described [on the wiki installation page](https://wiki.debian.org/DebianInstall)
