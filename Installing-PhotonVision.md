@@ -3,7 +3,7 @@ This page documents the procedures for getting PhotonVision up and running using
 ## Installing Ubuntu
 
 1. Partition sizing
-> * Size the main Windows partition to make room for the Debian install using DiskManager
+> * Size the main Windows partition to make room for the Ubuntu install using DiskManager
 > * Don't create a partition for Ubuntu. Let Ubuntu's installation process do this for you.
 > * If you are re-installing Ubuntu, use Windows DiskManager to clean away the partitions created by the previous install. Make sure you don't delete the main Windows partition, the recovery partition, or the EFI System partition.
 > > * You can access Windows Disk Management by right-clicking on "This PC" to open the computer management console.
