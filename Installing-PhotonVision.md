@@ -20,9 +20,12 @@ This page documents the procedures for getting PhotonVision up and running using
 > * Use the "delete" key at startup to enter BIOS
 > * Change the boot order so that the bootable USB drive is in the first position, and then select "Save and Exit"
 > * When the installation process loads, select the graphical install and proceed forward using the defaults.
-> * When you are prompted to provide non-free firmware, insert the firmware USB and continue. **DO NOT remove the image USB** to do this step.  Recommended use of the 3 ports is as follows: Image USB, keyboard, and firmware USB.
+> * When you are prompted to provide non-free firmware, insert the firmware USB and continue. **DO NOT remove the image USB** to do this step.  Recommended use of the 3 USB ports is as follows: Image USB, keyboard, and firmware USB.
 > * When setting up the user accounts, create a user account named "team1731" and use the standard team password for both the root and team1731 accounts.
 5. Other notes
+> * During one installation of Debian, the Wifi firmware was not installed as part of the initial install process. If this happens, you can install the Wifi firmware after the fact by doing the following:
+    * Test 1
+    * Test 2
 
 
 ## Installing PhotonVision
