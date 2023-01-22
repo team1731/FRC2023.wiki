@@ -7,7 +7,7 @@ This page documents the procedures for getting PhotonVision up and running using
 > * Don't create a partition for Debian. Let Debian's installation process do this for you.
 > * If you are re-installing Debian, use Windows DiskManager to clean away the partitions created by the previous install. Make sure you don't delete the main Windows partition, the recovery partition, or the EFI partition.
 2. Prepare a bootable USB drive
-> * Download the .iso image file for the latest stable release of Debian (11.6 used as of this writing)
+> * Download the .iso image file for the latest stable release of Debian ([11.6 amd64 netinst image](https://www.debian.org/releases/bullseye/debian-installer/) used as of this writing)
 > * Download [Rufus](https://rufus.ie/en/) to create a bootable USB with the .iso file as described [on the wiki installation page](https://wiki.debian.org/DebianInstall)
 > * Before burning the image, if necessary, reformat the USB drive to FAT32.
 > * Create the bootable drive using Rufus, making sure to select the "DD" writing mode.
