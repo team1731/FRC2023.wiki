@@ -11,38 +11,28 @@ This page documents the procedures for getting PhotonVision up and running using
 > * Download the .iso image file for the [Ubuntu LTS release (22.04)](https://ubuntu.com/download/desktop)
 > * You will also need to download software to create the bootable drive. The Ubuntu docs recommend [Rufus](https://rufus.ie/en/) if you are working on Windows or [balenaEtcher](https://www.balena.io/etcher) if you are working on a Mac.
 > * Before burning the image, if necessary, reformat the USB drive to FAT32.
-> * Create the bootable drive using Rufus, making sure to select the "DD" writing mode.
-3. Prepare the non-free firmware
-> * Download the [non-free firmware](https://cdimage.debian.org/cdimage/unofficial/non-free/firmware) (using [bullseye, version 11.6](https://cdimage.debian.org/cdimage/unofficial/non-free/firmware/bullseye/11.6.0/) as of this writing)
-> * You will use a separate USB drive for the firmware. Before copying the files, if necessary, reformat the USB drive to FAT32.
-> * Move the firmware zip to the USB drive and unpack it. Make sure that the unpacked files (e.g., *.deb) are all in a directory named "firmware"
-4. Run the Debian installation process
-> * Insert the bootable USB drive with the Debian image, and start the MiniPC.
-> * Use the "delete" key at startup to enter BIOS
-> * Change the boot order so that the bootable USB drive is in the first position, and then select "Save and Exit"
-> * When the installation process loads, select the graphical install and proceed forward using the defaults.
-> * When you are prompted to provide non-free firmware, insert the firmware USB and continue. **DO NOT remove the image USB** to do this step.  Recommended use of the 3 USB ports is as follows: Image USB, keyboard, and firmware USB.
+> * Review the Ubuntu documentation for [creating a bootable USB](https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu#1-overview). You will use a different process depending on whether you are creating the drive from Windows or Mac.
+> > [Windows process overview](https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview)
+> > [Mac process overview](https://ubuntu.com/tutorials/create-a-usb-stick-on-macos#1-overview)
+4. Run the Ubuntu installation process
+> * Insert the bootable USB drive with the Ubuntu image, and start the MiniPC.
+> * The MiniPC should boot using the USB drive, but if it does not, you can restart and enter BIOS to change the boot order.
+> > * To enter BIOS use the delete key
+> > * Then change the boot order so that the bootable USB drive is in the first position, and then select "Save and Exit"
+> * TBD
 > * When setting up the user accounts, create a user account named "team1731" and use the standard team password for both the root and team1731 accounts.
-
-
-**A note regarding wifi firmware:**
-
-During one installation of Debian, the Wifi firmware was not installed as part of the initial install process. If this happens, you can install the Wifi firmware after the fact by doing the following:
-> * Copy the *.deb file that begins with "firmware-iwlwifi" from the downloaded non-free firmware USB to the Downloads directory.
-> * Open up the console and move to the Downloads directory and run the command: dpkg -i *.deb
-> * Allow the installation to complete and the reboot the PC.
 
 
 
 ## Installing PhotonVision
 
-1. Read the PhotonVision docs for a [Debian-base co-processor installation](https://docs.photonvision.org/en/latest/docs/getting-started/installation/sw_install/other-coprocessors.html)
+1. Read the PhotonVision docs for a [Debian-based co-processor installation](https://docs.photonvision.org/en/latest/docs/getting-started/installation/sw_install/other-coprocessors.html)
 2. Run the installation
 > * Open up the console
 > * Run the commands listed in the docs to: download the install.sh file and make it executable, run it, and reboot the system.
 3. Verifying the installation
-> * After running the installation process and rebooting you should see that photonvision.service is running
+> * After running the installation process and rebooting, you should be able to load the PhotonVision web dashboard at http://localhost:5800
 
 
-## Loading the PhotonVision Dashboard
+## Configuring PhotonVision
 TBD
