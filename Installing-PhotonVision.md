@@ -19,8 +19,16 @@ This page documents the procedures for getting PhotonVision up and running using
 > * The MiniPC should boot using the USB drive, but if it does not, you can restart and enter BIOS to change the boot order.
 > > * To enter BIOS use the delete key
 > > * Then change the boot order so that the bootable USB drive is in the first position, and then select "Save and Exit"
-> * TBD
-> * When setting up the user accounts, create a user account named "team1731" and use the standard team password for both the root and team1731 accounts.
+> * It takes a bit when you are booting from the USB for the installation process to start, so be patient.
+> * Use these settings during the install process, otherwise you should be accepting the defaults:
+> > * On the "Updates and other software" screen, select the option to install 3rd party software for graphics and wifi hardware
+> > * When partition options display, select the option to install Ubuntu alongside Windows Boot Manager
+> > * For "Name" use "Team 1731"
+> > * For "Computer Name" use "photon"
+> > * For "Username" use "team1731" with the standard Team 1731 password
+> * When the process ends, you will need to reboot, and upon rebooting, you will be prompted to remove the bootable drive and hit Enter. 
+> * You are essentially done at this point. The boot process should now have Ubuntu in the first boot position, with Windows Boot Manager as another option.
+> * After the OS loads, make sure to change the power settings so that the PC never drops to a blank screen or suspends to save power. This will interfere with PhotonVision.
 
 
 
@@ -28,7 +36,7 @@ This page documents the procedures for getting PhotonVision up and running using
 
 1. Read the PhotonVision docs for a [Debian-based co-processor installation](https://docs.photonvision.org/en/latest/docs/getting-started/installation/sw_install/other-coprocessors.html)
 2. Run the installation
-> * Open up the console
+> * Open up a Terminal instance
 > * Run the commands listed in the docs to: download the install.sh file and make it executable, run it, and reboot the system.
 3. Verifying the installation
 > * After running the installation process and rebooting, you should be able to load the PhotonVision web dashboard at http://localhost:5800
