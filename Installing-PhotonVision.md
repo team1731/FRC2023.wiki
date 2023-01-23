@@ -8,8 +8,8 @@ This page documents the procedures for getting PhotonVision up and running using
 > * If you are re-installing Ubuntu, use Windows DiskManager to clean away the partitions created by the previous install. Make sure you don't delete the main Windows partition, the recovery partition, or the EFI System partition.
 > > * You can access Windows Disk Management by right-clicking on "This PC" to open the computer management console.
 2. Prepare a bootable USB drive
-> * Download the .iso image file for the latest stable release of Debian ([11.6 amd64 netinst image](https://www.debian.org/releases/bullseye/debian-installer/) used as of this writing)
-> * Download [Rufus](https://rufus.ie/en/) to create a bootable USB with the .iso file as described [on the wiki installation page](https://wiki.debian.org/DebianInstall)
+> * Download the .iso image file for the [Ubuntu LTS release (22.04)](https://ubuntu.com/download/desktop)
+> * You will also need to download software to create the bootable drive. The Ubuntu docs recommend [Rufus](https://rufus.ie/en/) if you are working on Windows or [balenaEtcher](https://www.balena.io/etcher) if you are working on a Mac.
 > * Before burning the image, if necessary, reformat the USB drive to FAT32.
 > * Create the bootable drive using Rufus, making sure to select the "DD" writing mode.
 3. Prepare the non-free firmware
