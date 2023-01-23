@@ -12,8 +12,8 @@ This page documents the procedures for getting PhotonVision up and running using
 > * You will also need to download software to create the bootable drive. The Ubuntu docs recommend [Rufus](https://rufus.ie/en/) if you are working on Windows or [balenaEtcher](https://www.balena.io/etcher) if you are working on a Mac.
 > * Before burning the image, if necessary, reformat the USB drive to FAT32.
 > * Review the Ubuntu documentation for [creating a bootable USB](https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu#1-overview). You will use a different process depending on whether you are creating the drive from Windows or Mac.
-> > [Windows process overview](https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview)
-> > [Mac process overview](https://ubuntu.com/tutorials/create-a-usb-stick-on-macos#1-overview)
+> > * [Windows process overview](https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview)
+> > * [Mac process overview](https://ubuntu.com/tutorials/create-a-usb-stick-on-macos#1-overview)
 4. Run the Ubuntu installation process
 > * Insert the bootable USB drive with the Ubuntu image, and start the MiniPC.
 > * The MiniPC should boot using the USB drive, but if it does not, you can restart and enter BIOS to change the boot order.
