@@ -42,8 +42,10 @@ TBD
 
 ## Unit Tests
 
-TBD
-"{LOCAL_PATH_TO_PROJECT}/FRC2023/ROBOT_CODE/RobotBase/build/reports/tests/test/index.html"
+You can a unit test report, or specifics regarding test failures
+"file://{LOCAL_PATH_TO_PROJECT}/FRC2023/ROBOT_CODE/RobotBase/build/reports/tests/test/index.html"
+e.g., on a Mac, it might look like this:
+"file:///Users/chris/dev/team1731/FRC2023/ROBOT_CODE/RobotBase/build/reports/tests/test/index.html"
 
 
 
