@@ -4,22 +4,32 @@ TBD
 
 TBD
 
-> ### State Machine
+> ### StateMachine
+> TBD
+> 
+> **Public Interface**
+> * public String getId
+> * public Status getStatus()
+> 
+> **Protected Methods**
+
+> ### StateHandler
+> TBD
+> **Methods**
+
+> ### StateChange
 > TBD
 
-> ### State Handler
-> TBD
-
-> ### State Change
-> TBD
-
-> ### State Machine Command
+> ### StateMachineCommand
 > TBD
 
 
 ## Inputs, States, and Transitions
 
 TBD
+
+> ### Subsystem Interactions
+> TBD
 
 ## Interaction Model
 
