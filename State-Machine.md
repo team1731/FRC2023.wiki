@@ -16,7 +16,6 @@ TBD
 > ### StateMachineCommand
 > TBD
 
-
 ## Interaction Model
 
 TBD
@@ -34,6 +33,14 @@ TBD
 > TBD
 
 ## Interaction Example
+
+TBD
+
+## Arm State Machine
+
+TBD
+
+## Unit Tests
 
 TBD
 
