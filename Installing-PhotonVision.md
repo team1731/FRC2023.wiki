@@ -25,7 +25,7 @@ This page documents the procedures for getting PhotonVision up and running using
 > > * When partition options display, select the option to install Ubuntu alongside Windows Boot Manager
 > > * For "Name" use "Team 1731"
 > > * For "Computer Name" use "photon"
-> > * For "Username" use "team1731" with the standard Team 1731 password
+> > * For "Username" use "team1731" with the standard Team 1731 farm-themed password
 > * When the process ends, you will need to reboot, and upon rebooting, you will be prompted to remove the bootable drive and hit Enter. 
 > * You are essentially done at this point. The boot process should now have Ubuntu in the first boot position, with Windows Boot Manager as another option.
 > * After the OS loads, make sure to change the power settings so that the PC never drops to a blank screen or suspends to save power. This will interfere with PhotonVision.
